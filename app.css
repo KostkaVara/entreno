@@ -137,3 +137,5 @@ dialog .desliza { flex-wrap:nowrap; overflow-x:auto; margin:0 -20px; padding:0 2
 section > .opciones { margin-top:12px; } section > .temas { margin-top:12px; }
 @media (prefers-reduced-motion:reduce) { .gesto { aspect-ratio:3/1; display:grid; grid-template-columns:1fr 1fr; } .gesto img { position:static; animation:none !important; } }
 .franjas input::-webkit-calendar-picker-indicator { display:none; } .cifras small { margin-left:4px; } .miniaturas { align-items:flex-start; }
+.agendaC h1 { font-size:30px; } .agendaC .pestanas button { padding:0 12px; } dialog h2:focus { outline:none; } .dias10:focus-visible { outline:none; }
+.linea li { align-items:center; padding-top:0; min-height:44px; } .linea span::before, .linea li > button:not(.marcaT)::before { top:calc(50% - 4px); } .linea li::after { top:calc(50% + 9px); height:26px; } .linea .marcaT { margin-block:0; }
