@@ -1,5 +1,5 @@
-const CACHE = 'entreno-049197f2a12a';
-const BASE = ['./', 'app.js', 'barra-ZMZDNJ3I.js', 'chunk-4YV3FFF5.js', 'chunk-DKFOY7XR.js', 'chunk-T7LTSVES.js', 'cinta-DQJVV3AH.js', 'demo-3KZTGACE.js', 'app.css', 'letra.woff2', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png'];
+const CACHE = 'entreno-eaee912f6a4d';
+const BASE = ['./', 'app.js', 'barra-DKIHOA5C.js', 'chunk-3BEPCZVR.js', 'chunk-7UFIPKB6.js', 'chunk-DKFOY7XR.js', 'chunk-SQE76S5B.js', 'chunk-T7LTSVES.js', 'chunk-YYHID5RR.js', 'chunk-Z4YB5KMM.js', 'cinta-PX3XUZFS.js', 'demo-FXZH7LWN.js', 'nativo-FBK2R7Z3.js', 'web-4IYJPRPH.js', 'web-J5GLHOAK.js', 'web-TKLEOKCI.js', 'app.css', 'letra.woff2', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png'];
 /* Cada versión se guarda entera y se sirve desde el móvil: abre al instante y nunca mezcla archivos de dos versiones. */
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE.map(u => new Request(u, { cache:'reload' }))))));
 self.addEventListener('message', e => { if (e.data === 'ya') self.skipWaiting(); });
