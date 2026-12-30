@@ -1,0 +1,18 @@
+name: Publicar
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+    inputs:
+      maquina: { type: string, default: ubuntu-24.04-arm }
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  publicar:
+    runs-on: ${{ inputs.maquina || 'ubuntu-24.04-arm' }}
+    timeout-minutes: 10
+    environment: { name: github-pages, url: '${{ steps.p.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+      - id: p
+        uses: actions/deploy-pages@v4
