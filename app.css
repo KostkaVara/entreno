@@ -112,3 +112,4 @@ dialog .propuesta { padding:0; list-style:none; } .propuesta li { margin:0; } .p
 @media (max-height:700px) { .entreno { gap:6px; } .plato { width:60px; height:60px; } .mando input { font-size:44px; } .entreno .principal { min-height:58px; } .cuenta strong { font-size:92px; } .titulo h1 { font-size:28px; } }
 @media (max-width:370px) { .cabeza h1 { font-size:33px; } .pestanas button { padding:0 12px; } }
 @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+.consejo { margin:20px 20px 0; padding:0 0 20px 18px; border-left:3px solid var(--ac); } .consejo p { margin:6px 0 14px; color:var(--tx2); } .consejo { padding-bottom:0; }
